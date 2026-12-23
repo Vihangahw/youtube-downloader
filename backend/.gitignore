@@ -2,4 +2,9 @@
 venv
 *.mkv
 *.webm
-*mp4
+*.mp4
+downloads/
+*.part
+*.mp3
+*.m4a
+__pycache__/
